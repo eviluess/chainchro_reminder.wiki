@@ -1,8 +1,9 @@
-This app can notify you the AP/Exploring/Soul/Brave before they are full to allow you prepare play the game with wasting 1 minutes!
+When will AP be full? Before or after the end of work?
 
-With the calculated result, you can know extract when the above parameters will reach the max.
+To avoid these anxiety, you can use this app to calculate the time when the AP/Exploring/Soul/Brave will be full.
 
-For example, you can know the AP will not be full until the end the work of day, you can do your job without anxiety.
+Because this app will send a notification, you should not reject the auto start and notify permission for it.
 
+If you have Japan/Korean/Taiwan/China version installed, it can be launched by tapping on the notification.
 
 [Please Refer to the illustration](https://github.com/eviluess/chainchro_reminder/wiki)
