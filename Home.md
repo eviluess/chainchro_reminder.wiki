@@ -1,1 +1,1 @@
-Welcome to the chainchro_reminder wiki!
+![](https://github.com/eviluess/chainchro_reminder/blob/master/release/illustration.png)
