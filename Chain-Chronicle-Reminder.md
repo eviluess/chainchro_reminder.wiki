@@ -7,3 +7,11 @@ Because this app will send a notification, you should not reject the auto start 
 If you have Japan/Korean/Taiwan/China version installed, it can be launched by tapping on the notification.
 
 [Please Refer to the illustration](https://github.com/eviluess/chainchro_reminder/wiki)
+
+# History
+
+v1.1.0
+* Auto Schedule Next Explorer
+
+v1.0.7
+* First Release
