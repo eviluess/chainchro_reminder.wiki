@@ -10,15 +10,18 @@ If you have Japan/Korean/Taiwan/China version installed, it can be launched by t
 
 # History
 
+
 v1.1.1
 
 2017/3/4
 *Adjust the logic of scheduling the next explorer.
 
+
 v1.1.0
 
 2017/3/2
 * Auto Schedule Next Explorer
+
 
 v1.0.7
 
