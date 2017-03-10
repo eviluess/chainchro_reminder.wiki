@@ -11,10 +11,16 @@ If you have Japan/Korean/Taiwan/China version installed, it can be launched by t
 # History
 
 
+v1.1.2
+
+2017/3/10
+* Allow multiple types of alters to be notified
+
+
 v1.1.1
 
 2017/3/4
-* Adjust the logic of scheduling the next explorer.
+* Adjust the logic of scheduling the next explorer
 
 
 v1.1.0
