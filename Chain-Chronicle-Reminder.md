@@ -11,6 +11,13 @@ If you have Japan/Korean/Taiwan/China version installed, it can be launched by t
 # History
 
 
+v1.1.3
+
+2017/3/19
+* The notification will display in the lock screen either
+* Auto scheduled exploring will be announced via toast
+
+
 v1.1.2
 
 2017/3/10
