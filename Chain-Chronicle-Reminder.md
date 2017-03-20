@@ -1,5 +1,7 @@
 When will AP be full? Before or after the end of work?
 
+The announce of Majin Attack is too late.
+
 To avoid these anxiety, you can use this app to calculate the time when the AP/Exploring/Soul/Brave will be full.
 
 Because this app will send a notification, you should not reject the auto start and notify permission for it.
@@ -9,6 +11,12 @@ If you have Japan/Korean/Taiwan/China version installed, it can be launched by t
 [Please Refer to the illustration](https://github.com/eviluess/chainchro_reminder/wiki)
 
 # History
+
+
+v1.1.4
+
+2017/3/20
+* The notification of Majin attack will be 4.5 minutes early because the Majin attack will not be triggered until a normal battle is finished.
 
 
 v1.1.3
