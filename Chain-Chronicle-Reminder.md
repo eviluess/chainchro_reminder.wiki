@@ -8,7 +8,7 @@ Because this app will send a notification, you should not reject the auto start 
 
 If you have Japan/Korean/Taiwan/China version installed, it can be launched by tapping on the notification.
 
-[Download](https://github.com/eviluess/chainchro_reminder/tree/master/release)
+[Application Download](https://github.com/eviluess/chainchro_reminder/tree/master/release)
 
 [Please Refer to the illustration](https://github.com/eviluess/chainchro_reminder/wiki)
 
