@@ -6,7 +6,7 @@ To avoid these anxiety, you can use this app to calculate the time when the AP/E
 
 Because this app will send a notification, you should not reject the auto start and notify permission for it.
 
-If you have Japan/Korean/Taiwan/China version installed, it can be launched by tapping on the notification.
+If you have Japan/China/Taiwan/Korea version installed, it can be launched by tapping on the notification.
 
 [Application Download](https://github.com/eviluess/chainchro_reminder/tree/master/release)
 
