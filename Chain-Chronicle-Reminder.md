@@ -13,6 +13,12 @@ If you have Japan/Korean/Taiwan/China version installed, it can be launched by t
 # History
 
 
+v1.1.5
+
+2017/3/21
+* The notification of Majin attack will not be created if the soul is larger than 6.
+
+
 v1.1.4
 
 2017/3/20
