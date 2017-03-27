@@ -15,6 +15,14 @@ If you have Japan/China/Taiwan/Korea version installed, it can be launched by ta
 # History
 
 
+v1.1.6
+
+2017/3/27
+* Replace a new icon for the application
+* Add a button on the action bar to set the alarms for convenience
+* Launch the application will not auto schedule the next exploring if it has already been scheduled in the notification bar
+
+
 v1.1.5
 
 2017/3/21
